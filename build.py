@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Builds the site into docs/ (the Pages workflow publishes that folder)."""
+import re
 import shutil
 from html import escape as e
 from pathlib import Path
@@ -65,6 +66,10 @@ def popups(projects):
 <form method="dialog"><button class="close" aria-label="Close">&times;</button></form>{detail(i, p, "h2")}</dialog>'''
         for i, p in enumerate(projects)) + '<script src="projects.js"></script>'
 
+def marked(text):
+    """Escapes text, highlighting any *word*."""
+    return re.sub(r"\*(.+?)\*", r"<em>\1</em>", e(text))
+
 def rows(items):
     return '<ul class="rows">' + "".join(
         f'<li><time>{e(y)}</time><span>{a(u, e(t)) if u else e(t)}<small>{e(where)}</small></span></li>' for y, t, where, u in items) + "</ul>"
@@ -94,7 +99,7 @@ def build():
 <section><h2>Talks and interviews</h2>{rows([(y, t, w, u) for y, t, w, u in TALKS])}</section>
 <section><h2>Writing</h2>{posts}<p>{a(LINKS["blog"], "Everything on the blog, back to 2004")}</p></section>''', "engineering")
 
-    services = "".join(f'<article><h2>{e(n)}</h2><p>{e(d)}</p><ul>{"".join(f"<li>{e(i)}</li>" for i in items)}</ul></article>' for n, d, items in SERVICES)
+    services = "".join(f'<article><h2>{e(n)}</h2><p>{e(d)}</p><ul>{"".join(f"<li>{marked(i)}</li>" for i in items)}</ul></article>' for n, d, items in SERVICES)
     page("consulting.html", "Consulting | Alex Henderson", "Fractional CTO, coaching, architecture and AI engineering consulting.", f'''
 <section class="intro"><h1>The org you have isn't quite the org you need yet.</h1>
 <p class="lede">That is the stage I enjoy most. I help founders, CTOs and senior engineers get from one to the other.</p></section>
