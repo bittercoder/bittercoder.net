@@ -18,16 +18,16 @@ HATS = [
 ]
 
 SERVICES = [
-    ("Fractional CTO", "For early-stage companies that need senior technical leadership before they need it five days a week.",
-     ["Technical and product strategy", "Hiring and shaping the first teams", "Architecture and build-or-buy calls"]),
+    ("AI and agentic engineering", "For teams that want coding agents to change how they deliver, with the guard rails to match.",
+     ["Ways of working with agents", "Delivery pipeline and review", "Where AI belongs in the product"]),
     ("CTO and senior engineer coaching", "For new and solo CTOs, and Staff or Principal engineers looking for their next gear.",
      ["Regular one-to-one sessions", "A sounding board for the hard calls", "The product and engineering boundary"]),
     ("Architecture and scaling", "For SaaS teams where the system or the organisation you have is not yet the one you need.",
      ["Brown-field system design", "Distributed systems, APIs and decomposition strategies", "Migrations without planned downtime",
       "YAGNI: figuring out what you *ARE* gonna need",
       "Event-driven systems and event sourcing"]),
-    ("AI and agentic engineering", "For teams that want coding agents to change how they deliver, with the guard rails to match.",
-     ["Ways of working with agents", "Delivery pipeline and review", "Where AI belongs in the product"]),
+    ("Fractional CTO", "For early-stage companies that need senior technical leadership before they need it five days a week.",
+     ["Technical and product strategy", "Hiring and shaping the first teams", "Architecture and build-or-buy calls"]),
 ]
 
 TALKS = [
