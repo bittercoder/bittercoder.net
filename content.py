@@ -23,7 +23,7 @@ SERVICES = [
     ("CTO and senior engineer coaching", "For new and solo CTOs, and Staff or Principal engineers looking for their next gear.",
      ["Regular one-to-one sessions", "A sounding board for the hard calls", "The product and engineering boundary"]),
     ("Architecture and scaling", "For SaaS teams where the system or the organisation you have is not yet the one you need.",
-     ["Brown-field system design", "Distributed systems, APIs and AWS", "Migrations without planned downtime"]),
+     ["Brown-field system design", "Distributed systems, APIs and decomposition strategies", "Migrations without planned downtime"]),
     ("AI and agentic engineering", "For teams that want coding agents to change how they deliver, with the guard rails to match.",
      ["Ways of working with agents", "Delivery pipeline and review", "Where AI belongs in the product"]),
 ]
