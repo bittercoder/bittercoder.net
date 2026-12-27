@@ -52,7 +52,7 @@ PROJECTS = [
          about="An indulgent, Lisp-derived language on the .NET runtime, for the project that is yours alone.",
          points=["Expressive macros", "Erlang-like processes, mailboxes and supervisors", "Error messages that teach",
                  "Every .NET library a call away", "A REPL that runs in your browser"],
-         links=[("Read the docs", "https://blog.bittercoder.net/lispish/"), ("Try the REPL", "https://blog.bittercoder.net/lispish/repl.html"), ("Source", "https://github.com/bittercoder/lispish")]),
+         links=[("Read the docs", "https://lispish.bittercoder.net/"), ("Try the REPL", "https://lispish.bittercoder.net/repl.html"), ("Source", "https://github.com/bittercoder/lispish")]),
     dict(slug="devdefined-oauth", name="DevDefined.OAuth", show=True, status="archive", stack="C#, .NET",
          line="OAuth for .NET, from the early days of OAuth.",
          about="A library for building OAuth 1.0 and 1.0a consumers and providers on the .NET Framework. It is no longer maintained.",
