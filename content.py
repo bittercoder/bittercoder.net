@@ -24,7 +24,8 @@ SERVICES = [
      ["Regular one-to-one sessions", "A sounding board for the hard calls", "The product and engineering boundary"]),
     ("Architecture and scaling", "For SaaS teams where the system or the organisation you have is not yet the one you need.",
      ["Brown-field system design", "Distributed systems, APIs and decomposition strategies", "Migrations without planned downtime",
-      "YAGNI: figuring out what you *ARE* gonna need"]),
+      "YAGNI: figuring out what you *ARE* gonna need",
+      "Event-driven systems and event sourcing"]),
     ("AI and agentic engineering", "For teams that want coding agents to change how they deliver, with the guard rails to match.",
      ["Ways of working with agents", "Delivery pipeline and review", "Where AI belongs in the product"]),
 ]
