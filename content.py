@@ -10,7 +10,7 @@ LINKS = {
 
 HATS = [
     ("Distinguished Engineer", "Auror", "https://www.auror.co",
-     "Working across the whole engineering group on a retail crime intelligence platform, and helping shape engineering strategy as it scales."),
+     "Working across the whole engineering group on a retail crime intelligence platform, and helping shape technical engineering strategy as it scales."),
     ("CTO and co-founder", "Worklibrary (formerly Zoolibrary)", None,
      "Building Edison, a modern take on legal practice management."),
     ("Fractional CTO", "Birdeey", "https://birdeey.com/",
